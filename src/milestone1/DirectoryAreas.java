@@ -77,9 +77,16 @@ public final class DirectoryAreas {
   }
 
   public Area findAreaById(String id) {
-    logger.debug("Looking for area {}", id);
-    FindAreaByIdVisitor visitor = new FindAreaByIdVisitor(id);
-    rootArea.accept(visitor);
-    return visitor.getResultArea();
+    if (id.equals("ROOT")) {
+      // Special id that means that the wanted area is the root.
+      // This is because the Flutter app client doesn't know the
+      // id of the root, differently from the simulator
+      return rootArea;
+    } else {
+      FindAreaByIdVisitor visitor = new FindAreaByIdVisitor(id);
+      rootArea.accept(visitor);
+      return visitor.getResultArea(); // o el nombre de tu getter en el Visitor
+    }
   }
+
 }
