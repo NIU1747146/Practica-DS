@@ -1,462 +1,525 @@
-2026-12-13 19:30:36 [main] INFO  milestone1.WebServer - Server started. Listening for connections on port : 8080 ...
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - resource /get_children?ROOT
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - 1 ROOT
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
-2026-12-13 19:30:54 [Thread-0] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
-2026-12-13 19:30:54 [Thread-0] DEBUG milestone1.WebServer - answer
+2026-12-13 20:18:35 [main] INFO  milestone1.WebServer - Server started. Listening for connections on port : 8080 ...
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - resource /get_children?ROOT
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - 1 ROOT
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:18:36 [Thread-0] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:18:36 [Thread-0] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
 {"areas":[{"id":"basement","class":"partition"},{"id":"ground_floor","class":"partition"},{"id":"floor1","class":"partition"},{"access_doors":[],"id":"stairs","class":"space"},{"access_doors":[],"id":"exterior","class":"space"}],"id":"building","class":"partition"}
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - socketThread : GET /get_children?basement HTTP/1.1
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - input GET /get_children?basement HTTP/1.1
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - resource /get_children?basement
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - 1 basement
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - tokens : [get_children, basement, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=basement}
-2026-12-13 19:31:03 [Thread-1] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=basement}
-2026-12-13 19:31:03 [Thread-1] DEBUG milestone1.WebServer - answer
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - resource /get_children?ROOT
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - 1 ROOT
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:18:44 [Thread-1] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:18:44 [Thread-1] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"areas":[{"id":"basement","class":"partition"},{"id":"ground_floor","class":"partition"},{"id":"floor1","class":"partition"},{"access_doors":[],"id":"stairs","class":"space"},{"access_doors":[],"id":"exterior","class":"space"}],"id":"building","class":"partition"}
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - socketThread : GET /get_children?ground_floor HTTP/1.1
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - input GET /get_children?ground_floor HTTP/1.1
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - resource /get_children?ground_floor
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - 1 ground_floor
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - tokens : [get_children, ground_floor, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ground_floor}
+2026-12-13 20:18:58 [Thread-2] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ground_floor}
+2026-12-13 20:18:58 [Thread-2] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"areas":[{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"},{"access_doors":[{"originSpace":"hall","destinationSpace":"room1","closed":true,"id":"D5","state":"unlocked"}],"id":"room1","class":"space"},{"access_doors":[{"originSpace":"hall","destinationSpace":"room2","closed":true,"id":"D6","state":"unlocked"}],"id":"room2","class":"space"}],"id":"ground_floor","class":"partition"}
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - resource /get_children?hall
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - 1 hall
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
+2026-12-13 20:18:59 [Thread-3] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
+2026-12-13 20:18:59 [Thread-3] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"}
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - socketThread : GET /get_children?basement HTTP/1.1
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - input GET /get_children?basement HTTP/1.1
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - resource /get_children?basement
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - 1 basement
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - tokens : [get_children, basement, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=basement}
+2026-12-13 20:19:17 [Thread-4] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=basement}
+2026-12-13 20:19:17 [Thread-4] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
 {"areas":[{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}],"id":"basement","class":"partition"}
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - resource /get_children?parking
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - 1 parking
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
-2026-12-13 19:31:04 [Thread-2] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
-2026-12-13 19:31:04 [Thread-2] DEBUG milestone1.WebServer - answer
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:18 [Thread-5] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:18 [Thread-5] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
 {"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - socketThread : GET /get_children?ground_floor HTTP/1.1
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - input GET /get_children?ground_floor HTTP/1.1
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - resource /get_children?ground_floor
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - 1 ground_floor
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - tokens : [get_children, ground_floor, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ground_floor}
-2026-12-13 19:31:08 [Thread-3] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ground_floor}
-2026-12-13 19:31:08 [Thread-3] DEBUG milestone1.WebServer - answer
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=open&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=open&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=open&datetime=2026-12-13T20:19&doorId=D1
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 0 reader
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 4 open
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 6 2026-12-13T20:19
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 7 doorId
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - 8 D1
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, open, datetime, 2026-12-13T20:19, doorId, D1, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=open, now=2026-12-13T20:19, doorID=D1, closed=false, authorized=false, reasons=[]}
+2026-12-13 20:19:20 [Thread-6] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=open, now=2026-12-13T20:19, doorID=D1, closed=false, authorized=true, reasons=[]}
+2026-12-13 20:19:20 [Thread-6] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"areas":[{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"},{"access_doors":[{"originSpace":"hall","destinationSpace":"room1","closed":true,"id":"D5","state":"unlocked"}],"id":"room1","class":"space"},{"access_doors":[{"originSpace":"hall","destinationSpace":"room2","closed":true,"id":"D6","state":"unlocked"}],"id":"room2","class":"space"}],"id":"ground_floor","class":"partition"}
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:09 [Thread-4] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:09 [Thread-4] DEBUG milestone1.WebServer - answer
+{"reasons":[],"authorized":true,"action":"open","closed":false,"state":"unlocked","doorId":"D1"}
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:20 [Thread-7] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:20 [Thread-7] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"}
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=lock&datetime=2026-12-13T19:31&doorId=D3 HTTP/1.1
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=lock&datetime=2026-12-13T19:31&doorId=D3 HTTP/1.1
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=lock&datetime=2026-12-13T19:31&doorId=D3
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 0 reader
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 4 lock
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 7 doorId
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - 8 D3
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, lock, datetime, 2026-12-13T19:31, doorId, D3, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=lock, now=2026-12-13T19:31, doorID=D3, closed=false, authorized=false, reasons=[]}
-2026-12-13 19:31:10 [Thread-5] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}
-2026-12-13 19:31:10 [Thread-5] DEBUG milestone1.WebServer - answer
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":false,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=lock&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=lock&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=lock&datetime=2026-12-13T20:19&doorId=D1
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 0 reader
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 4 lock
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 6 2026-12-13T20:19
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 7 doorId
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - 8 D1
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, lock, datetime, 2026-12-13T20:19, doorId, D1, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=lock, now=2026-12-13T20:19, doorID=D1, closed=false, authorized=false, reasons=[]}
+2026-12-13 20:19:21 [Thread-8] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D1, closed=false, authorized=true, reasons=[]}
+2026-12-13 20:19:21 [Thread-8] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D3"}
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:10 [Thread-6] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:10 [Thread-6] DEBUG milestone1.WebServer - answer
+{"reasons":[],"authorized":true,"action":"lock","closed":false,"state":"unlocked","doorId":"D1"}
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:21 [Thread-9] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:21 [Thread-9] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"locked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"}
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=unlock&datetime=2026-12-13T19:31&doorId=D3 HTTP/1.1
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=unlock&datetime=2026-12-13T19:31&doorId=D3 HTTP/1.1
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=unlock&datetime=2026-12-13T19:31&doorId=D3
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 0 reader
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 4 unlock
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 7 doorId
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - 8 D3
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, unlock, datetime, 2026-12-13T19:31, doorId, D3, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=unlock, now=2026-12-13T19:31, doorID=D3, closed=false, authorized=false, reasons=[]}
-2026-12-13 19:31:11 [Thread-7] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}
-2026-12-13 19:31:11 [Thread-7] DEBUG milestone1.WebServer - answer
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":false,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=close&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=close&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=close&datetime=2026-12-13T20:19&doorId=D1
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 0 reader
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 4 close
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 6 2026-12-13T20:19
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 7 doorId
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - 8 D1
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, close, datetime, 2026-12-13T20:19, doorId, D1, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=close, now=2026-12-13T20:19, doorID=D1, closed=false, authorized=false, reasons=[]}
+2026-12-13 20:19:26 [Thread-10] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=close, now=2026-12-13T20:19, doorID=D1, closed=true, authorized=true, reasons=[]}
+2026-12-13 20:19:26 [Thread-10] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D3"}
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:11 [Thread-8] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:11 [Thread-8] DEBUG milestone1.WebServer - answer
+{"reasons":[],"authorized":true,"action":"close","closed":true,"state":"unlocked","doorId":"D1"}
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:26 [Thread-11] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:26 [Thread-11] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"}
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - resource /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 0 area
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 4 lock
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 7 areaId
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - 8 hall
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, lock, datetime, 2026-12-13T19:31, areaId, hall, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=hall, requestsDoors=}
-2026-12-13 19:31:14 [Thread-9] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=hall, requestsDoors=[Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D4, closed=true, authorized=true, reasons=[]}]}
-2026-12-13 19:31:14 [Thread-9] DEBUG milestone1.WebServer - answer
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=lock&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=lock&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=lock&datetime=2026-12-13T20:19&doorId=D1
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 0 reader
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 4 lock
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 6 2026-12-13T20:19
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 7 doorId
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - 8 D1
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, lock, datetime, 2026-12-13T20:19, doorId, D1, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=lock, now=2026-12-13T20:19, doorID=D1, closed=false, authorized=false, reasons=[]}
+2026-12-13 20:19:27 [Thread-12] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D1, closed=true, authorized=true, reasons=[]}
+2026-12-13 20:19:27 [Thread-12] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"areaId":"hall","action":"lock","requestsDoors":[{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D4"}]}
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:14 [Thread-10] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:14 [Thread-10] DEBUG milestone1.WebServer - answer
+{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D1"}
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:27 [Thread-13] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:27 [Thread-13] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"locked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"locked"}],"id":"hall","class":"space"}
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - resource /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 0 area
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 4 lock
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 7 areaId
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - 8 hall
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, lock, datetime, 2026-12-13T19:31, areaId, hall, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=hall, requestsDoors=}
-2026-12-13 19:31:15 [Thread-11] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=hall, requestsDoors=[Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D4, closed=true, authorized=true, reasons=[]}]}
-2026-12-13 19:31:15 [Thread-11] DEBUG milestone1.WebServer - answer
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"locked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=open&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=open&datetime=2026-12-13T20:19&doorId=D1 HTTP/1.1
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=open&datetime=2026-12-13T20:19&doorId=D1
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 0 reader
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 4 open
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 6 2026-12-13T20:19
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 7 doorId
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - 8 D1
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, open, datetime, 2026-12-13T20:19, doorId, D1, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=open, now=2026-12-13T20:19, doorID=D1, closed=false, authorized=false, reasons=[]}
+2026-12-13 20:19:28 [Thread-14] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=open, now=2026-12-13T20:19, doorID=D1, closed=true, authorized=true, reasons=[]}
+2026-12-13 20:19:28 [Thread-14] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"areaId":"hall","action":"lock","requestsDoors":[{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D4"}]}
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:15 [Thread-12] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:15 [Thread-12] DEBUG milestone1.WebServer - answer
+{"reasons":[],"authorized":true,"action":"open","closed":true,"state":"locked","doorId":"D1"}
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:28 [Thread-15] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:19:28 [Thread-15] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"locked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"locked"}],"id":"hall","class":"space"}
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - resource /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=hall
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 0 area
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 4 lock
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 7 areaId
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - 8 hall
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, lock, datetime, 2026-12-13T19:31, areaId, hall, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=hall, requestsDoors=}
-2026-12-13 19:31:16 [Thread-13] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=hall, requestsDoors=[Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D4, closed=true, authorized=true, reasons=[]}]}
-2026-12-13 19:31:16 [Thread-13] DEBUG milestone1.WebServer - answer
-HTTP/1.0 200 OK
-Content-type: application/json
-Access-Control-Allow-Origin: *
-
-{"areaId":"hall","action":"lock","requestsDoors":[{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D4"}]}
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:16 [Thread-14] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:16 [Thread-14] DEBUG milestone1.WebServer - answer
-HTTP/1.0 200 OK
-Content-type: application/json
-Access-Control-Allow-Origin: *
-
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"locked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"locked"}],"id":"hall","class":"space"}
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=unlock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=unlock&datetime=2026-12-13T19:31&areaId=hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - resource /area?credential=11343&action=unlock&datetime=2026-12-13T19:31&areaId=hall
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 0 area
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 4 unlock
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 7 areaId
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - 8 hall
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, unlock, datetime, 2026-12-13T19:31, areaId, hall, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=unlock, now=2026-12-13T19:31, areaId=hall, requestsDoors=}
-2026-12-13 19:31:16 [Thread-15] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=unlock, now=2026-12-13T19:31, areaId=hall, requestsDoors=[Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D4, closed=true, authorized=true, reasons=[]}]}
-2026-12-13 19:31:16 [Thread-15] DEBUG milestone1.WebServer - answer
-HTTP/1.0 200 OK
-Content-type: application/json
-Access-Control-Allow-Origin: *
-
-{"areaId":"hall","action":"unlock","requestsDoors":[{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D4"}]}
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:16 [Thread-16] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:16 [Thread-16] DEBUG milestone1.WebServer - answer
-HTTP/1.0 200 OK
-Content-type: application/json
-Access-Control-Allow-Origin: *
-
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"}
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=ROOT HTTP/1.1
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=ROOT HTTP/1.1
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - resource /area?credential=11343&action=lock&datetime=2026-12-13T19:31&areaId=ROOT
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 0 area
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 4 lock
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 7 areaId
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - 8 ROOT
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, lock, datetime, 2026-12-13T19:31, areaId, ROOT, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=ROOT, requestsDoors=}
-2026-12-13 19:31:20 [Thread-17] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=lock, now=2026-12-13T19:31, areaId=ROOT, requestsDoors=[Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D1, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D2, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D4, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D5, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D6, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D7, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D8, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T19:31, doorID=D9, closed=true, authorized=true, reasons=[]}]}
-2026-12-13 19:31:20 [Thread-17] DEBUG milestone1.WebServer - answer
-HTTP/1.0 200 OK
-Content-type: application/json
-Access-Control-Allow-Origin: *
-
-{"areaId":"ROOT","action":"lock","requestsDoors":[{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D1"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D2"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D4"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D5"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D6"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D7"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D8"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D9"}]}
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - resource /get_children?ROOT
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - 1 ROOT
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
-2026-12-13 19:31:20 [Thread-18] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
-2026-12-13 19:31:20 [Thread-18] DEBUG milestone1.WebServer - answer
-HTTP/1.0 200 OK
-Content-type: application/json
-Access-Control-Allow-Origin: *
-
-{"areas":[{"id":"basement","class":"partition"},{"id":"ground_floor","class":"partition"},{"id":"floor1","class":"partition"},{"access_doors":[],"id":"stairs","class":"space"},{"access_doors":[],"id":"exterior","class":"space"}],"id":"building","class":"partition"}
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=unlock&datetime=2026-12-13T19:31&areaId=ROOT HTTP/1.1
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=unlock&datetime=2026-12-13T19:31&areaId=ROOT HTTP/1.1
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - resource /area?credential=11343&action=unlock&datetime=2026-12-13T19:31&areaId=ROOT
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 0 area
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 1 credential
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 2 11343
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 3 action
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 4 unlock
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 5 datetime
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 6 2026-12-13T19:31
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 7 areaId
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - 8 ROOT
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, unlock, datetime, 2026-12-13T19:31, areaId, ROOT, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=unlock, now=2026-12-13T19:31, areaId=ROOT, requestsDoors=}
-2026-12-13 19:31:21 [Thread-19] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=unlock, now=2026-12-13T19:31, areaId=ROOT, requestsDoors=[Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D1, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D2, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D4, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D5, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D6, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D7, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D8, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T19:31, doorID=D9, closed=true, authorized=true, reasons=[]}]}
-2026-12-13 19:31:21 [Thread-19] DEBUG milestone1.WebServer - answer
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"locked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=unlock&datetime=2026-12-13T20:19&areaId=ROOT HTTP/1.1
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=unlock&datetime=2026-12-13T20:19&areaId=ROOT HTTP/1.1
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - resource /area?credential=11343&action=unlock&datetime=2026-12-13T20:19&areaId=ROOT
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 0 area
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 4 unlock
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 6 2026-12-13T20:19
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 7 areaId
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - 8 ROOT
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, unlock, datetime, 2026-12-13T20:19, areaId, ROOT, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=unlock, now=2026-12-13T20:19, areaId=ROOT, requestsDoors=}
+2026-12-13 20:19:47 [Thread-16] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=unlock, now=2026-12-13T20:19, areaId=ROOT, requestsDoors=[Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D1, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D2, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D4, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D5, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D6, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D7, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D8, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:19, doorID=D9, closed=true, authorized=true, reasons=[]}]}
+2026-12-13 20:19:47 [Thread-16] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
 {"areaId":"ROOT","action":"unlock","requestsDoors":[{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D1"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D2"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D4"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D5"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D6"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D7"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D8"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D9"}]}
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - resource /get_children?ROOT
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - 1 ROOT
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
-2026-12-13 19:31:21 [Thread-20] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
-2026-12-13 19:31:21 [Thread-20] DEBUG milestone1.WebServer - answer
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - resource /get_children?ROOT
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - 1 ROOT
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:19:47 [Thread-17] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:19:47 [Thread-17] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
 {"areas":[{"id":"basement","class":"partition"},{"id":"ground_floor","class":"partition"},{"id":"floor1","class":"partition"},{"access_doors":[],"id":"stairs","class":"space"},{"access_doors":[],"id":"exterior","class":"space"}],"id":"building","class":"partition"}
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - socketThread : GET /get_children?stairs HTTP/1.1
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - input GET /get_children?stairs HTTP/1.1
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - resource /get_children?stairs
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - 1 stairs
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - tokens : [get_children, stairs, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=stairs}
-2026-12-13 19:31:24 [Thread-21] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=stairs}
-2026-12-13 19:31:24 [Thread-21] DEBUG milestone1.WebServer - answer
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - socketThread : GET /refresh HTTP/1.1
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - input GET /refresh HTTP/1.1
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - resource /refresh
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - 0 refresh
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - tokens : [refresh, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - created request refresh RequestRefresh{[]}
+2026-12-13 20:19:55 [Thread-18] INFO  milestone1.WebServer - refresh
+2026-12-13 20:19:55 [Thread-18] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[],"id":"stairs","class":"space"}
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - socketThread : GET /get_children?exterior HTTP/1.1
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - input GET /get_children?exterior HTTP/1.1
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - resource /get_children?exterior
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - 1 exterior
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - tokens : [get_children, exterior, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=exterior}
-2026-12-13 19:31:26 [Thread-22] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=exterior}
-2026-12-13 19:31:26 [Thread-22] DEBUG milestone1.WebServer - answer
+{"doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"},{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"},{"originSpace":"hall","destinationSpace":"room1","closed":true,"id":"D5","state":"unlocked"},{"originSpace":"hall","destinationSpace":"room2","closed":true,"id":"D6","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"corridor","closed":true,"id":"D7","state":"unlocked"},{"originSpace":"corridor","destinationSpace":"room3","closed":true,"id":"D8","state":"unlocked"},{"originSpace":"corridor","destinationSpace":"IT","closed":true,"id":"D9","state":"unlocked"}]}
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - socketThread : GET /refresh HTTP/1.1
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - input GET /refresh HTTP/1.1
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - resource /refresh
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - 0 refresh
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - tokens : [refresh, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - created request refresh RequestRefresh{[]}
+2026-12-13 20:19:57 [Thread-19] INFO  milestone1.WebServer - refresh
+2026-12-13 20:19:57 [Thread-19] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[],"id":"exterior","class":"space"}
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - socketThread : GET /get_children?floor1 HTTP/1.1
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - input GET /get_children?floor1 HTTP/1.1
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - resource /get_children?floor1
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - 1 floor1
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - tokens : [get_children, floor1, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=floor1}
-2026-12-13 19:31:28 [Thread-23] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=floor1}
-2026-12-13 19:31:28 [Thread-23] DEBUG milestone1.WebServer - answer
+{"doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"},{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"},{"originSpace":"hall","destinationSpace":"room1","closed":true,"id":"D5","state":"unlocked"},{"originSpace":"hall","destinationSpace":"room2","closed":true,"id":"D6","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"corridor","closed":true,"id":"D7","state":"unlocked"},{"originSpace":"corridor","destinationSpace":"room3","closed":true,"id":"D8","state":"unlocked"},{"originSpace":"corridor","destinationSpace":"IT","closed":true,"id":"D9","state":"unlocked"}]}
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=lock&datetime=2026-12-13T20:19&areaId=ROOT HTTP/1.1
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=lock&datetime=2026-12-13T20:19&areaId=ROOT HTTP/1.1
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - resource /area?credential=11343&action=lock&datetime=2026-12-13T20:19&areaId=ROOT
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 0 area
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 4 lock
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 6 2026-12-13T20:19
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 7 areaId
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - 8 ROOT
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, lock, datetime, 2026-12-13T20:19, areaId, ROOT, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=lock, now=2026-12-13T20:19, areaId=ROOT, requestsDoors=}
+2026-12-13 20:19:59 [Thread-20] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=lock, now=2026-12-13T20:19, areaId=ROOT, requestsDoors=[Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D1, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D2, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D4, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D5, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D6, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D7, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D8, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=lock, now=2026-12-13T20:19, doorID=D9, closed=true, authorized=true, reasons=[]}]}
+2026-12-13 20:19:59 [Thread-20] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"areas":[{"access_doors":[{"originSpace":"stairs","destinationSpace":"corridor","closed":true,"id":"D7","state":"unlocked"}],"id":"corridor","class":"space"},{"access_doors":[{"originSpace":"corridor","destinationSpace":"room3","closed":true,"id":"D8","state":"unlocked"}],"id":"room3","class":"space"},{"access_doors":[{"originSpace":"corridor","destinationSpace":"IT","closed":true,"id":"D9","state":"unlocked"}],"id":"IT","class":"space"}],"id":"floor1","class":"partition"}
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - socketThread : GET /get_children?IT HTTP/1.1
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - input GET /get_children?IT HTTP/1.1
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - resource /get_children?IT
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - 1 IT
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - tokens : [get_children, IT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=IT}
-2026-12-13 19:31:30 [Thread-24] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=IT}
-2026-12-13 19:31:30 [Thread-24] DEBUG milestone1.WebServer - answer
+{"areaId":"ROOT","action":"lock","requestsDoors":[{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D1"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D2"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D4"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D5"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D6"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D7"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D8"},{"reasons":[],"authorized":true,"action":"lock","closed":true,"state":"locked","doorId":"D9"}]}
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - resource /get_children?ROOT
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - 1 ROOT
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:19:59 [Thread-21] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:19:59 [Thread-21] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[{"originSpace":"corridor","destinationSpace":"IT","closed":true,"id":"D9","state":"unlocked"}],"id":"IT","class":"space"}
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - socketThread : GET /get_children?ground_floor HTTP/1.1
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - input GET /get_children?ground_floor HTTP/1.1
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - resource /get_children?ground_floor
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - 1 ground_floor
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - tokens : [get_children, ground_floor, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ground_floor}
-2026-12-13 19:31:32 [Thread-25] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ground_floor}
-2026-12-13 19:31:32 [Thread-25] DEBUG milestone1.WebServer - answer
+{"areas":[{"id":"basement","class":"partition"},{"id":"ground_floor","class":"partition"},{"id":"floor1","class":"partition"},{"access_doors":[],"id":"stairs","class":"space"},{"access_doors":[],"id":"exterior","class":"space"}],"id":"building","class":"partition"}
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - socketThread : GET /refresh HTTP/1.1
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - input GET /refresh HTTP/1.1
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - resource /refresh
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - 0 refresh
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - tokens : [refresh, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - created request refresh RequestRefresh{[]}
+2026-12-13 20:20:00 [Thread-22] INFO  milestone1.WebServer - refresh
+2026-12-13 20:20:00 [Thread-22] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"areas":[{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"},{"access_doors":[{"originSpace":"hall","destinationSpace":"room1","closed":true,"id":"D5","state":"unlocked"}],"id":"room1","class":"space"},{"access_doors":[{"originSpace":"hall","destinationSpace":"room2","closed":true,"id":"D6","state":"unlocked"}],"id":"room2","class":"space"}],"id":"ground_floor","class":"partition"}
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - socketThread : GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - input GET /get_children?hall HTTP/1.1
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - method GET
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - resource /get_children?hall
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - 0 get_children
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - 1 hall
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - tokens : [get_children, hall, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:33 [Thread-26] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=hall}
-2026-12-13 19:31:33 [Thread-26] DEBUG milestone1.WebServer - answer
+{"doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"locked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"locked"},{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"locked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"locked"},{"originSpace":"hall","destinationSpace":"room1","closed":true,"id":"D5","state":"locked"},{"originSpace":"hall","destinationSpace":"room2","closed":true,"id":"D6","state":"locked"},{"originSpace":"stairs","destinationSpace":"corridor","closed":true,"id":"D7","state":"locked"},{"originSpace":"corridor","destinationSpace":"room3","closed":true,"id":"D8","state":"locked"},{"originSpace":"corridor","destinationSpace":"IT","closed":true,"id":"D9","state":"locked"}]}
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - socketThread : GET /area?credential=11343&action=unlock&datetime=2026-12-13T20:20&areaId=ROOT HTTP/1.1
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - input GET /area?credential=11343&action=unlock&datetime=2026-12-13T20:20&areaId=ROOT HTTP/1.1
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - resource /area?credential=11343&action=unlock&datetime=2026-12-13T20:20&areaId=ROOT
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 0 area
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 4 unlock
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 6 2026-12-13T20:20
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 7 areaId
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - 8 ROOT
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - tokens : [area, credential, 11343, action, unlock, datetime, 2026-12-13T20:20, areaId, ROOT, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - created request area Request{credential=11343, action=unlock, now=2026-12-13T20:20, areaId=ROOT, requestsDoors=}
+2026-12-13 20:20:03 [Thread-23] INFO  milestone1.WebServer - processed request area Request{credential=11343, action=unlock, now=2026-12-13T20:20, areaId=ROOT, requestsDoors=[Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D1, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D2, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D3, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D4, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D5, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D6, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D7, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D8, closed=true, authorized=true, reasons=[]}, Request{credential=11343, userName=Ana, action=unlock, now=2026-12-13T20:20, doorID=D9, closed=true, authorized=true, reasons=[]}]}
+2026-12-13 20:20:03 [Thread-23] DEBUG milestone1.WebServer - answer
 HTTP/1.0 200 OK
 Content-type: application/json
 Access-Control-Allow-Origin: *
 
-{"access_doors":[{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"}],"id":"hall","class":"space"}
+{"areaId":"ROOT","action":"unlock","requestsDoors":[{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D1"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D2"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D3"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D4"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D5"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D6"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D7"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D8"},{"reasons":[],"authorized":true,"action":"unlock","closed":true,"state":"unlocked","doorId":"D9"}]}
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - socketThread : GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - input GET /get_children?ROOT HTTP/1.1
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - resource /get_children?ROOT
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - 1 ROOT
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - tokens : [get_children, ROOT, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:20:03 [Thread-24] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=ROOT}
+2026-12-13 20:20:03 [Thread-24] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"areas":[{"id":"basement","class":"partition"},{"id":"ground_floor","class":"partition"},{"id":"floor1","class":"partition"},{"access_doors":[],"id":"stairs","class":"space"},{"access_doors":[],"id":"exterior","class":"space"}],"id":"building","class":"partition"}
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - socketThread : GET /refresh HTTP/1.1
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - input GET /refresh HTTP/1.1
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - resource /refresh
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - 0 refresh
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - tokens : [refresh, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - created request refresh RequestRefresh{[]}
+2026-12-13 20:20:04 [Thread-25] INFO  milestone1.WebServer - refresh
+2026-12-13 20:20:04 [Thread-25] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"},{"originSpace":"exterior","destinationSpace":"hall","closed":true,"id":"D3","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"hall","closed":true,"id":"D4","state":"unlocked"},{"originSpace":"hall","destinationSpace":"room1","closed":true,"id":"D5","state":"unlocked"},{"originSpace":"hall","destinationSpace":"room2","closed":true,"id":"D6","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"corridor","closed":true,"id":"D7","state":"unlocked"},{"originSpace":"corridor","destinationSpace":"room3","closed":true,"id":"D8","state":"unlocked"},{"originSpace":"corridor","destinationSpace":"IT","closed":true,"id":"D9","state":"unlocked"}]}
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - socketThread : GET /get_children?basement HTTP/1.1
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - input GET /get_children?basement HTTP/1.1
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - resource /get_children?basement
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - 1 basement
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - tokens : [get_children, basement, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=basement}
+2026-12-13 20:21:05 [Thread-26] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=basement}
+2026-12-13 20:21:05 [Thread-26] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"areas":[{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}],"id":"basement","class":"partition"}
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:21:06 [Thread-27] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:21:06 [Thread-27] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":true,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - socketThread : GET /reader?credential=11343&action=open&datetime=2026-12-13T09:30&doorId=D1 HTTP/1.1
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - input GET /reader?credential=11343&action=open&datetime=2026-12-13T09:30&doorId=D1 HTTP/1.1
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - resource /reader?credential=11343&action=open&datetime=2026-12-13T09:30&doorId=D1
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 0 reader
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 1 credential
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 2 11343
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 3 action
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 4 open
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 5 datetime
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 6 2026-12-13T09:30
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 7 doorId
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - 8 D1
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - tokens : [reader, credential, 11343, action, open, datetime, 2026-12-13T09:30, doorId, D1, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - created request reader Request{credential=11343, userName=unknown, action=open, now=2026-12-13T09:30, doorID=D1, closed=false, authorized=false, reasons=[]}
+2026-12-13 20:21:10 [Thread-28] INFO  milestone1.WebServer - processed request reader Request{credential=11343, userName=Ana, action=open, now=2026-12-13T09:30, doorID=D1, closed=false, authorized=true, reasons=[]}
+2026-12-13 20:21:10 [Thread-28] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"reasons":[],"authorized":true,"action":"open","closed":false,"state":"unlocked","doorId":"D1"}
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:21:12 [Thread-29] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:21:12 [Thread-29] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":false,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - socketThread : GET /get_children?parking HTTP/1.1
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - input GET /get_children?parking HTTP/1.1
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - method GET
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - resource /get_children?parking
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - 0 get_children
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - 1 parking
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - tokens : [get_children, parking, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - created request get_children RequestChildren{areaId=parking}
+2026-12-13 20:21:16 [Thread-30] INFO  milestone1.WebServer - processed request get_children RequestChildren{areaId=parking}
+2026-12-13 20:21:16 [Thread-30] DEBUG milestone1.WebServer - answer
+HTTP/1.0 200 OK
+Content-type: application/json
+Access-Control-Allow-Origin: *
+
+{"access_doors":[{"originSpace":"exterior","destinationSpace":"parking","closed":false,"id":"D1","state":"unlocked"},{"originSpace":"stairs","destinationSpace":"parking","closed":true,"id":"D2","state":"unlocked"}],"id":"parking","class":"space"}
