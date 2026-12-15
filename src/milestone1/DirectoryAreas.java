@@ -85,7 +85,7 @@ public final class DirectoryAreas {
     } else {
       FindAreaByIdVisitor visitor = new FindAreaByIdVisitor(id);
       rootArea.accept(visitor);
-      return visitor.getResultArea(); // o el nombre de tu getter en el Visitor
+      return visitor.getResultArea();
     }
   }
 
