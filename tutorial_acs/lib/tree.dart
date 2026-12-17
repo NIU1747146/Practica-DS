@@ -1,6 +1,8 @@
 abstract class Area{
   late String id;
   late List<dynamic> children;
+  // "locked", "unlocked", "mixed" or "none", computed by the server for all the doors of the area
+  String doorsState = "";
   Area(this.id, this.children);
 }
 
@@ -16,7 +18,8 @@ class Door {
   late String id;
   late bool closed;
   late String state;
-  Door({required this.id, this.state="unlocked", this.closed=true});
+  late String space; // space the door gives access to, only used in the propped doors screen
+  Door({required this.id, this.state="unlocked", this.closed=true, this.space=""});
 }
 
 class Tree {
@@ -37,6 +40,7 @@ class Tree {
         } else {
           assert(false);
         }
+        children.last.doorsState = area['doors_state'] ?? "";
       }
       root = Partition(dec['id'], children);
     } else if (dec['class'] == "space") {
@@ -48,5 +52,6 @@ class Tree {
     } else {
       assert(false);
     }
+    root.doorsState = dec['doors_state'] ?? "";
   }
 }

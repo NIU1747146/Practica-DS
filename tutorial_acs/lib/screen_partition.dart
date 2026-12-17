@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:tutorial_acs/menu.dart';
+import 'package:tutorial_acs/recents.dart';
 import 'package:tutorial_acs/requests.dart';
+import 'package:tutorial_acs/results.dart';
 import 'package:tutorial_acs/screen_space.dart';
+import 'package:tutorial_acs/strings.dart';
 import 'package:tutorial_acs/tree.dart';
 
 class ScreenPartition extends StatefulWidget {
@@ -19,6 +23,9 @@ class _ScreenPartitionState extends State<ScreenPartition> {
   void initState() {
     super.initState();
     futureTree = getTree(widget.id);
+    if (widget.id != "ROOT") {
+      addRecent(Recent(widget.id, 'partition'));
+    }
   }
 
   void _refresh() {
@@ -27,13 +34,15 @@ class _ScreenPartitionState extends State<ScreenPartition> {
     });
   }
 
-  void _showFeedback(String message) {
+  void _showFeedback(String message, {bool isWarning = false}) {
     if (!mounted) return;
     ScaffoldMessenger.of(context).hideCurrentSnackBar();
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(message),
-        duration: const Duration(seconds: 2),
+        backgroundColor: isWarning ? Colors.orange.shade800 : Colors.blueGrey.shade800,
+        // longer if some door failed, so there is time to read which ones
+        duration: Duration(seconds: isWarning ? 5 : 2),
       ),
     );
   }
@@ -52,36 +61,43 @@ class _ScreenPartitionState extends State<ScreenPartition> {
               actions: <Widget>[
                 IconButton(
                   icon: const Icon(Icons.lock),
-                  tooltip: 'Lock Area',
+                  tooltip: tr(context, 'lockArea'),
                   onPressed: () async {
-                    await lockArea(widget.id);
+                    final res = await lockArea(widget.id);
+                    if (!context.mounted) return;
                     _refresh();
                     _showFeedback(
-                      'Lock sent to ${snapshot.data!.root.id} (open doors remain unlocked)',
+                      areaResultMessage(context, 'lock', res),
+                      isWarning: !isAreaActionDone('lock', res),
                     );
                   },
                 ),
                 IconButton(
                   icon: const Icon(Icons.lock_open),
-                  tooltip: 'Unlock Area',
+                  tooltip: tr(context, 'unlockArea'),
                   onPressed: () async {
-                    await unlockArea(widget.id);
+                    final res = await unlockArea(widget.id);
+                    if (!context.mounted) return;
                     _refresh();
-                    _showFeedback('Unlock sent to ${snapshot.data!.root.id}');
+                    _showFeedback(
+                      areaResultMessage(context, 'unlock', res),
+                      isWarning: !isAreaActionDone('unlock', res),
+                    );
                   },
                 ),
                 IconButton(
                   icon: const Icon(Icons.refresh),
-                  tooltip: 'Refresh',
+                  tooltip: tr(context, 'refresh'),
                   onPressed: _refresh,
                 ),
                 IconButton(
                   icon: const Icon(Icons.home),
-                  tooltip: 'Home',
+                  tooltip: tr(context, 'home'),
                   onPressed: () {
                     Navigator.of(context).popUntil((route) => route.isFirst);
                   },
                 ),
+                const AppMenu(),
               ],
             ),
             body: ListView.separated(
@@ -95,7 +111,7 @@ class _ScreenPartitionState extends State<ScreenPartition> {
           );
         } else if (snapshot.hasError) {
           return Scaffold(
-            appBar: AppBar(title: const Text('Error')),
+            appBar: AppBar(title: Text(tr(context, 'error'))),
             body: Center(child: Text("${snapshot.error}")),
           );
         }
@@ -116,19 +132,43 @@ class _ScreenPartitionState extends State<ScreenPartition> {
       return ListTile(
         leading: const Icon(Icons.apartment, color: Colors.blue),
         title: Text(area.id),
-        subtitle: const Text('Partition', style: TextStyle(fontSize: 14)),
-        trailing: const Icon(Icons.chevron_right),
+        subtitle: Text(tr(context, 'partition') + _doorsStateText(area),
+            style: const TextStyle(fontSize: 14)),
+        trailing: _buildTrailing(area),
         onTap: () => _navigateDownPartition(area.id),
       );
     } else {
       return ListTile(
         leading: const Icon(Icons.meeting_room, color: Colors.teal),
         title: Text(area.id),
-        subtitle: const Text('Space', style: TextStyle(fontSize: 14)),
-        trailing: const Icon(Icons.chevron_right),
+        subtitle: Text(tr(context, 'space') + _doorsStateText(area),
+            style: const TextStyle(fontSize: 14)),
+        trailing: _buildTrailing(area),
         onTap: () => _navigateDownSpace(area.id),
       );
     }
+  }
+
+  // Only when all the doors of the area are in the same state, if not nothing is shown
+  String _doorsStateText(Area area) {
+    if (area.doorsState == 'locked') {
+      return ' • ${tr(context, 'allLocked')}';
+    } else if (area.doorsState == 'unlocked') {
+      return ' • ${tr(context, 'allUnlocked')}';
+    }
+    return '';
+  }
+
+  // Same colors as the doors in the space screen: orange locked, green unlocked
+  Widget _buildTrailing(Area area) {
+    List<Widget> icons = <Widget>[];
+    if (area.doorsState == 'locked') {
+      icons.add(const Icon(Icons.lock, color: Colors.orange));
+    } else if (area.doorsState == 'unlocked') {
+      icons.add(const Icon(Icons.lock_open, color: Colors.green));
+    }
+    icons.add(const Icon(Icons.chevron_right));
+    return Row(mainAxisSize: MainAxisSize.min, children: icons);
   }
 
   void _navigateDownPartition(String childId) {

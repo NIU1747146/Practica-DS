@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:tutorial_acs/menu.dart';
+import 'package:tutorial_acs/recents.dart';
 import 'package:tutorial_acs/requests.dart';
+import 'package:tutorial_acs/results.dart';
+import 'package:tutorial_acs/strings.dart';
 import 'package:tutorial_acs/tree.dart';
 
 class ScreenSpace extends StatefulWidget {
@@ -18,6 +22,7 @@ class _StateScreenSpace extends State<ScreenSpace> {
   void initState() {
     super.initState();
     futureTree = getTree(widget.id);
+    addRecent(Recent(widget.id, 'space'));
   }
 
   void _refresh() {
@@ -33,7 +38,7 @@ class _StateScreenSpace extends State<ScreenSpace> {
       SnackBar(
         content: Text(message),
         backgroundColor: isWarning ? Colors.orange.shade800 : Colors.blueGrey.shade800,
-        duration: const Duration(seconds: 2),
+        duration: Duration(seconds: isWarning ? 5 : 2),
       ),
     );
   }
@@ -54,34 +59,43 @@ class _StateScreenSpace extends State<ScreenSpace> {
               actions: <Widget>[
                 IconButton(
                   icon: const Icon(Icons.lock),
-                  tooltip: 'Lock Space',
+                  tooltip: tr(context, 'lockSpace'),
                   onPressed: () async {
-                    await lockArea(widget.id);
+                    final res = await lockArea(widget.id);
+                    if (!context.mounted) return;
                     _refresh();
-                    _showFeedback('Lock requested for space ${snapshot.data!.root.id}');
+                    _showFeedback(
+                      areaResultMessage(context, 'lock', res),
+                      isWarning: !isAreaActionDone('lock', res),
+                    );
                   },
                 ),
                 IconButton(
                   icon: const Icon(Icons.lock_open),
-                  tooltip: 'Unlock Space',
+                  tooltip: tr(context, 'unlockSpace'),
                   onPressed: () async {
-                    await unlockArea(widget.id);
+                    final res = await unlockArea(widget.id);
+                    if (!context.mounted) return;
                     _refresh();
-                    _showFeedback('Unlock requested for space ${snapshot.data!.root.id}');
+                    _showFeedback(
+                      areaResultMessage(context, 'unlock', res),
+                      isWarning: !isAreaActionDone('unlock', res),
+                    );
                   },
                 ),
                 IconButton(
                   icon: const Icon(Icons.refresh),
-                  tooltip: 'Refresh',
+                  tooltip: tr(context, 'refresh'),
                   onPressed: _refresh,
                 ),
                 IconButton(
                   icon: const Icon(Icons.home),
-                  tooltip: 'Home',
+                  tooltip: tr(context, 'home'),
                   onPressed: () {
                     Navigator.of(context).popUntil((route) => route.isFirst);
                   },
                 ),
+                const AppMenu(),
               ],
             ),
             body: Stack(
@@ -112,7 +126,7 @@ class _StateScreenSpace extends State<ScreenSpace> {
           );
         } else if (snapshot.hasError) {
           return Scaffold(
-            appBar: AppBar(title: const Text('Error')),
+            appBar: AppBar(title: Text(tr(context, 'error'))),
             body: Center(child: Text("${snapshot.error}")),
           );
         }
@@ -130,17 +144,24 @@ class _StateScreenSpace extends State<ScreenSpace> {
   Widget _buildRow(Door door, int index) {
     final bool isLocked = door.state == 'locked';
     final bool isPropped = door.state == 'propped';
+    final bool isUnlockedShortly = door.state == 'unlocked_shortly';
 
-    IconData stateIcon = isLocked ? Icons.lock : Icons.lock_open;
+    // unlocked_shortly has a timer icon because it will lock again by itself
+    IconData stateIcon = isLocked
+        ? Icons.lock
+        : (isUnlockedShortly ? Icons.timer : Icons.lock_open);
     Color stateColor = isPropped
         ? Colors.red
-        : (isLocked ? Colors.orange : Colors.green);
+        : (isLocked
+            ? Colors.orange
+            : (isUnlockedShortly ? Colors.amber.shade700 : Colors.green));
 
     return ListTile(
       leading: Icon(stateIcon, color: stateColor, size: 30),
       title: Text(door.id),
       subtitle: Text(
-        '${door.state.toUpperCase()} • ${door.closed ? "Closed" : "Open"}',
+        '${tr(context, door.state).toUpperCase()} • '
+        '${door.closed ? tr(context, 'doorClosed') : tr(context, 'doorOpen')}',
         style: TextStyle(
           fontSize: 14,
           color: !door.closed ? Colors.red.shade700 : Colors.grey.shade700,
@@ -156,42 +177,49 @@ class _StateScreenSpace extends State<ScreenSpace> {
               door.closed ? Icons.sensor_door_outlined : Icons.sensor_door,
               size: 18,
             ),
-            label: Text(door.closed ? 'Open' : 'Close'),
+            label: Text(door.closed ? tr(context, 'openBtn') : tr(context, 'closeBtn')),
             onPressed: () async {
+              String action = door.closed ? 'open' : 'close';
               final res = door.closed
                   ? await openDoor(door)
                   : await closeDoor(door);
+              if (!mounted) return;
               _refresh();
-              if (res['authorized'] == false) {
-                _showFeedback(
-                  'Cannot open ${door.id}: door is locked',
-                  isWarning: true,
-                );
-              }
+              addRecent(Recent(door.id, 'door', spaceId: widget.id));
+              _showFeedback(
+                doorResultMessage(context, action, res),
+                isWarning: !isDoorActionDone(action, res),
+              );
             },
           ),
           // Botón Lock / Unlock
           isLocked
               ? ElevatedButton.icon(
             icon: const Icon(Icons.lock_open, size: 18),
-            label: const Text('Unlock'),
+            label: Text(tr(context, 'unlockBtn')),
             onPressed: () async {
-              await unlockDoor(door);
+              final res = await unlockDoor(door);
+              if (!mounted) return;
               _refresh();
+              addRecent(Recent(door.id, 'door', spaceId: widget.id));
+              _showFeedback(
+                doorResultMessage(context, 'unlock', res),
+                isWarning: !isDoorActionDone('unlock', res),
+              );
             },
           )
               : ElevatedButton.icon(
             icon: const Icon(Icons.lock, size: 18),
-            label: const Text('Lock'),
+            label: Text(tr(context, 'lockBtn')),
             onPressed: () async {
               final res = await lockDoor(door);
+              if (!mounted) return;
               _refresh();
-              if (res['state'] != 'locked') {
-                _showFeedback(
-                  'Cannot lock ${door.id}: close the door first',
-                  isWarning: true,
-                );
-              }
+              addRecent(Recent(door.id, 'door', spaceId: widget.id));
+              _showFeedback(
+                doorResultMessage(context, 'lock', res),
+                isWarning: !isDoorActionDone('lock', res),
+              );
             },
           ),
         ],

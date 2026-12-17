@@ -37,6 +37,7 @@ public class Space extends Area {
     JSONObject json = new JSONObject();
     json.put("class", "space");
     json.put("id", id);
+    json.put("doors_state", getDoorsState());
     JSONArray jsonDoors = new JSONArray();
     for (Door d : doorsGivingAccess) {
       jsonDoors.put(d.toJson());

@@ -41,6 +41,7 @@ public class Partition extends Area {
     JSONObject json = new JSONObject();
     json.put("class", "partition");
     json.put("id", id);
+    json.put("doors_state", getDoorsState());
     JSONArray jsonAreas = new JSONArray();
     if (depth > 0) {
       for (Area a : children) {

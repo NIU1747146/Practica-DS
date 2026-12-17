@@ -1,5 +1,7 @@
 package milestone1;
 
+import milestone1.doorstates.States;
+import milestone2.DoorsGivingAccessVisitor;
 import milestone2.Visitor;
 import org.json.JSONObject;
 
@@ -21,4 +23,33 @@ public abstract class Area {
   public abstract void accept(Visitor visitor);
 
   public abstract JSONObject toJson(int depth);
+
+  // Says if all the doors giving access to this area are locked ("locked"), all unlocked
+  // ("unlocked") or some of each ("mixed"). It is sent in the JSON so the Flutter app can show
+  // it without asking for every door. The doors are found with the same visitor as RequestArea.
+  public String getDoorsState() {
+    DoorsGivingAccessVisitor visitor = new DoorsGivingAccessVisitor();
+    accept(visitor);
+
+    int locked = 0;
+    int unlocked = 0;
+    for (Door door : visitor.getDoors()) {
+      if (door.getStateName().equals(States.LOCKED)) {
+        locked++;
+      } else if (door.getStateName().equals(States.UNLOCKED)) {
+        unlocked++;
+      }
+    }
+
+    int total = visitor.getDoors().size();
+    if (total == 0) {
+      return "none";
+    } else if (locked == total) {
+      return "locked";
+    } else if (unlocked == total) {
+      return "unlocked";
+    } else {
+      return "mixed";
+    }
+  }
 }
